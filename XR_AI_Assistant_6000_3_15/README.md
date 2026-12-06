@@ -2,6 +2,8 @@
 
 For team development, clone [ATLAS-Illinois/ATLAS-XR-AI-Assistant](https://github.com/ATLAS-Illinois/ATLAS-XR-AI-Assistant) and open its `XR_AI_Assistant_6000_3_15` folder. Submit future project changes to the ATLAS repository.
 
+Confirm [ATLAS sync PR #1](https://github.com/ATLAS-Illinois/ATLAS-XR-AI-Assistant/pull/1) has merged before cloning for this version. Until then, use the [current project in the personal repository](https://github.com/DJMikeLee/ATLAS-XR-AI-Assistant/tree/main/XR_AI_Assistant_6000_3_15).
+
 This standalone Unity project presents a compact heads-up display with hand gestures, live captions, translation, assistant speech, camera and gallery controls, and walking navigation. Some features use external services. The scene uses the Built-in Render Pipeline and the Oculus XR Plug-in. The campus game that later integrated this assistant lives in the [ATLAS Quad Games repository](https://github.com/ATLAS-Illinois/ATLAS-VR-Quad-Games).
 
 Start with the [future-intern handoff](HANDOFF.md) for feature boundaries, service ownership, phone-companion deployment and the build acceptance checklist. Quad-specific game tutorials and local landmark navigation are maintained in the separate Quad Games project.
