@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ATLAS Phone Tracker</title>
+    <style>
+        :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #121212; color: #eee; }
+        body { margin: 0; padding: 24px 16px; }
+        main { max-width: 420px; margin: auto; padding: 24px; border-radius: 18px; background: #222; }
+        h1 { font-size: 24px; margin-top: 0; }
+        #room { letter-spacing: .2em; font-size: 42px; font-weight: 700; color: #80caff; }
+        #qrcode { width: fit-content; margin: 16px 0; padding: 12px; background: white; }
+        #qrcode:empty { display: none; }
+        button { min-height: 48px; width: 100%; margin-top: 10px; padding: 12px; border: 0; border-radius: 8px; font: inherit; font-weight: 600; cursor: pointer; }
+        button:disabled { opacity: .5; cursor: default; }
+        .primary { background: #80caff; color: #101010; }
+        dl { display: grid; grid-template-columns: 80px 1fr; gap: 10px; line-height: 1.4; }
+        dd { margin: 0; overflow-wrap: anywhere; }
+        dt, .hint { color: #bbb; }
+        .hint { font-size: 14px; line-height: 1.5; }
+        input { box-sizing: border-box; width: 100%; min-height: 46px; padding: 10px; margin-top: 8px; border: 1px solid #777; border-radius: 6px; background: #161616; color: #eee; font: inherit; }
+        details { margin-top: 20px; border-top: 1px solid #555; padding-top: 16px; }
+        summary { cursor: pointer; min-height: 32px; }
+        label { display: block; margin-top: 12px; }
+        #room-link { font-size: 13px; }
+    </style>
+</head>
+<body>
+<main>
+    <h1>ATLAS Phone Tracker</h1>
+    <p>Enter this room number in the headset's Map page.</p>
+    <div id="room" aria-label="Room number">----</div>
+    <div id="qrcode" aria-label="Room number QR code"></div>
+    <button id="start" class="primary">Start sharing location</button>
+    <button id="compass" hidden>Allow compass</button>
+    <button id="wake-retry" hidden>Keep screen awake</button>
+    <button id="reconnect" disabled>Reconnect</button>
+    <button id="stop" disabled>Stop sharing</button>
+    <div aria-live="polite">
+        <dl>
+            <dt>Relay</dt><dd id="connection">Not connected</dd>
+            <dt>Location</dt><dd id="location">Waiting to start</dd>
+            <dt>Compass</dt><dd id="heading">Waiting to start</dd>
+            <dt>Screen</dt><dd id="wake">Starts when you share location</dd>
+        </dl>
+    </div>
+    <p class="hint">Keep this page visible and the phone unlocked. Screen awake can prevent automatic sleep; manually locking the phone or switching apps can pause GPS. Return here to reconnect and get a fresh fix.</p>
+    <p class="hint">Both devices need internet access. The phone can use mobile data; use a hotspot only if the headset needs an internet connection.</p>
+    <details>
+        <summary>Pairing and next time</summary>
+        <form id="join-room">
+            <label for="room-input">Use an existing room number</label>
+            <input id="room-input" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" autocomplete="off" required>
+            <button type="submit">Use this room</button>
+        </form>
+        <label for="room-link">Shortcut to this room</label>
+        <input id="room-link" readonly>
+        <button id="copy-link">Copy room link</button>
+        <p id="room-feedback" class="hint" role="status"></p>
+        <p class="hint">Bookmark this room link or use your browser's Add to Home Screen option. Next time, open it and tap Start sharing location. The room is remembered when browser storage is available; location is never saved.</p>
+        <button id="reset">New room number</button>
+    </details>
+    <p class="hint">Hold the phone flat in portrait orientation and point its top in your direction of travel. The compass follows the phone, not your headset.</p>
+    <p class="hint">A room number pairs devices; it is not a private password. Only share location while testing.</p>
+</main>
+<!-- Existing companion QR dependency. Room-number pairing still works if it is unavailable. -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="config.js"></script>
+<script src="tracker.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+# ComprehensiveRigExample
+
+Last updated: 2026-09-04
+
+- Source: `Assets/Samples/Meta XR Interaction ​SDK/77.0.0/Example Scenes/ComprehensiveRigExample.unity`.
+- Role: Imported SDK example; scene name identifies its demonstrated feature.
+- Build status: not enabled in the current build; not an established app entry point.
+- Direct serialized objects: 274. Prefab instances can expand this at load time.
+- All serialized source text inspected for component and prefab references. This is static coverage, not runtime testing.
+
+## Direct script GUID candidates
+
+- `Library/PackageCache/com.meta.xr.sdk.core@f8b4cfb2789f/Scripts/OVRCameraRig.cs`
+- `Library/PackageCache/com.meta.xr.sdk.core@f8b4cfb2789f/Scripts/Util/OVRHand.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction.ovr@964224d78bc9/Runtime/Scripts/Input/HandSkeletonOVR.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction.ovr@964224d78bc9/Runtime/Scripts/UnityCanvas/OVRCanvasMeshRenderer.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/AudioTrigger.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/ComprehensiveRigExampleUI/CanvasGroupAlphaToggle.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/ComprehensiveRigExampleUI/GridSpacingScaler.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/ComprehensiveRigExampleUI/RectSizeConstraint.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/ComprehensiveRigExampleUI/RoundedBoxUIProperties.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/ComprehensiveRigExampleUI/RoundedBoxVideoController.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/ComprehensiveRigExampleUI/VirtualLayout.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/HandGrabUse/Effects/WaterSpray/WaterSpray.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/HandGrabUse/Effects/WaterSpray/WaterSprayNozzleTransformer.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/Locomotion/AdjustableAudio.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/Locomotion/LocomotorSound.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/MoveRelativeToTargetProvider.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/PanelWithManipulators/CanvasSizeConstraint.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/PanelWithManipulators/ColliderSizeConstraint.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/PanelWithManipulators/PanelSetup.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/PanelWithManipulators/SkinnedRoundedBoxMesh.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/PanelWithManipulators/UnionClippedPlaneSurface.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/PanelWithManipulators/UpdateRoundedBoxAnchorConstraint.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Scripts/RespawnOnDrop.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/DistanceGrab/Visuals/ReticleDataGhost.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/DistanceGrab/Visuals/ReticleDataIcon.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/DistanceGrab/Visuals/ReticleDataMesh.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Grab/SnapSurfaces/SphereGrabSurface.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Input/Controllers/Controller.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Input/Controllers/ControllerButtonUsageActiveState.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Input/HMD/Hmd.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Input/Hands/DataModifiers/SyntheticHand.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Input/Hands/Hand.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Input/Hands/HandRef.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Core/ActiveStateTracker.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Core/InteractableGroupView.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Core/InteractableTriggerBroadcaster.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Core/InteractorActiveState.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Core/SecondaryInteractorFilter.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Grabbable/GrabFreeTransformer.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Grabbable/Grabbable.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/DistanceGrab/DistanceGrabInteractable.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/DistanceGrab/DistanceGrabInteractor.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/DistanceHandGrab/DistanceHandGrabInteractable.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/DistanceHandGrab/DistanceHandGrabInteractor.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/Grab/GrabInteractable.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/HandGrab/HandGrabInteractable.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/HandGrab/HandGrabPose.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/Locomotion/FirstPersonLocomotor.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/Locomotion/LocomotionEventsConnection.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/Locomotion/Teleport/TeleportInteractable.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/Locomotion/Teleport/Visuals/ReticleDataTeleport.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/Locomotion/Tunneling/LocomotionTunneling.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/Locomotion/Turn/TurnLocomotionBroadcaster.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/Locomotion/Turn/TurnerEventBroadcaster.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/Poke/PokeInteractable.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/Ray/RayInteractable.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/Ray/RayInteractor.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/Snap/SnapInteractable.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/Snap/SnapInteractor.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/TouchHandGrab/TouchHandGrabInteractable.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/TouchHandGrab/TouchHandGrabInteractor.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Models/UseGrab/HandGrabUseInteractable.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Surfaces/BoundsClipper.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Surfaces/ClippedCylinderSurface.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Surfaces/ClippedPlaneSurface.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Surfaces/ColliderSurface.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Surfaces/CylinderClipper.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Surfaces/CylinderSurface.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Surfaces/PhysicsLayerSurface.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Interaction/Surfaces/PlaneSurface.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/MaterialProperties/MaterialPropertyBlockEditor.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Movements/AutoMoveTowardsTargetProvider.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Movements/MoveAtSourceProvider.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Movements/MoveFromTargetProvider.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Movements/MoveTowardsTargetProvider.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/PoseDetection/FingerFeatureStateProvider.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/PoseDetection/HmdOffset.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/PoseDetection/TransformFeatureStateProvider.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Selection/Controllers/ControllerOffset.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Selection/Hands/HandRootOffset.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Shapes/Cylinder.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Unity/PointableCanvas.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Unity/PointableCanvasMesh.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Unity/PointableCanvasModule.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Unity/PointableCanvasUnityEventWrapper.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Unity/PointableUnityEventWrapper.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Unity/RectTransformBoundsClipperDriver.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Unity/UnityCanvas/CanvasCylinder.cs`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Scripts/Unity/UnityCanvas/CanvasRenderTexture.cs`
+- `Library/PackageCache/com.unity.ugui@23e8d17bfaf9/Runtime/TMP/TextMeshProUGUI.cs`
+- `Library/PackageCache/com.unity.ugui@23e8d17bfaf9/Runtime/UGUI/EventSystem/EventSystem.cs`
+- `Library/PackageCache/com.unity.ugui@23e8d17bfaf9/Runtime/UGUI/UI/Core/GraphicRaycaster.cs`
+- `Library/PackageCache/com.unity.ugui@23e8d17bfaf9/Runtime/UGUI/UI/Core/Image.cs`
+- `Library/PackageCache/com.unity.ugui@23e8d17bfaf9/Runtime/UGUI/UI/Core/Layout/CanvasScaler.cs`
+- `Library/PackageCache/com.unity.ugui@23e8d17bfaf9/Runtime/UGUI/UI/Core/Layout/ContentSizeFitter.cs`
+- `Library/PackageCache/com.unity.ugui@23e8d17bfaf9/Runtime/UGUI/UI/Core/Layout/GridLayoutGroup.cs`
+- `Library/PackageCache/com.unity.ugui@23e8d17bfaf9/Runtime/UGUI/UI/Core/Layout/HorizontalLayoutGroup.cs`
+- `Library/PackageCache/com.unity.ugui@23e8d17bfaf9/Runtime/UGUI/UI/Core/Layout/LayoutElement.cs`
+- `Library/PackageCache/com.unity.ugui@23e8d17bfaf9/Runtime/UGUI/UI/Core/Layout/VerticalLayoutGroup.cs`
+- `Library/PackageCache/com.unity.ugui@23e8d17bfaf9/Runtime/UGUI/UI/Core/Mask.cs`
+- `Library/PackageCache/com.unity.ugui@23e8d17bfaf9/Runtime/UGUI/UI/Core/ScrollRect.cs`
+- `Library/PackageCache/com.unity.ugui@23e8d17bfaf9/Runtime/UGUI/UI/Core/Scrollbar.cs`
+- `Library/PackageCache/com.unity.ugui@23e8d17bfaf9/Runtime/UGUI/UI/Core/Slider.cs`
+- `Library/PackageCache/com.unity.ugui@23e8d17bfaf9/Runtime/UGUI/UI/Core/Toggle.cs`
+
+## Direct prefab references
+
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Prefabs/InteractableObjectLabel.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction.ovr@964224d78bc9/Runtime/Prefabs/OVRInteractionComprehensive.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.core@f8b4cfb2789f/Prefabs/OVRCameraRig.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Audio/Prefabs/DistanceGrabHoverAudio.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Objects/Props/Mug/Mug.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Objects/UISet/Prefabs/Button/UnityUIToggleBased/SecondaryButton_IconAndLabel.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Prefabs/LocomotionSettingsWiring.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Prefabs/Locomotion/TeleportHotspot.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Audio/Prefabs/BasicPokeButtonReleaseAudio.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Prefabs/TouchHandGrab/TouchHandGrabInteractor.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Objects/UISet/Prefabs/DropDown/DropDown1LineTextOnly.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Audio/Prefabs/BasicPokeButtonPressAudio.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Audio/Prefabs/BasicGrabReleaseAudio.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Prefabs/TextTileButton_IconAndLabel_Regular_ComprehensiveScene.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Objects/Props/ChessPiece/ChessPiece.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Prefabs/LocomotionSettingsUI.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Objects/UISet/Prefabs/Button/UnityUIToggleBased/TextTileButton_IconAndLabel_Regular.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Objects/UISet/Prefabs/Button/UnityUIToggleBased/BorderlessButton_IconAndLabel_LeftAligned.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Objects/UISet/Prefabs/Slider/SmallSlider_LabelsAndIcons.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Objects/Environment/Tooltips/DialogContainerCanvas.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Audio/Prefabs/BasicGrabPickupAudio.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Objects/UISet/Prefabs/Button/UnityUIToggleBased/BorderlessButton_IconAndLabel.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction.ovr@964224d78bc9/Runtime/Sample/Prefabs/ISDKExampleMenu.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Audio/Prefabs/DistanceGrabPullAudio.prefab`
+- `Library/PackageCache/com.meta.xr.sdk.interaction@0a0b3efbe99d/Runtime/Sample/Prefabs/PanelWithManipulators.prefab`
+
+## Relationship to the app
+
+See [sample scene explanation](imported-samples.md), [scene catalog](_catalog.md), and [main scene](ui-quest-display.md). Imported examples are not evidence that the app implements the demonstrated feature.

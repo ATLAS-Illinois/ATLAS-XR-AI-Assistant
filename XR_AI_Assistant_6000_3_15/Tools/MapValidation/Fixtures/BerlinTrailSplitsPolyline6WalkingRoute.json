@@ -1,0 +1,2290 @@
+{
+  "code": "Ok",
+  "routes": [
+    {
+      "geometry": "sikdcBg`epXn@G??ImD??G{C??UB??o@F??EmAoDgwA??OgF??sAH??}BR??_CP??_AH??CiA??EyA??KwD??KmE??EoA}Aqq@??{Awo@??sJ~@gG?qmAfL??YlC??iAP??]ZMJk@d@??eA~@??a@L??[w@??}p@`H??Wx@??UF??u@d@??aAl@c@V??UB??_@i@??sIb@??eBJ??em@vF??ip@tG??Ag@GaD??IyDAk@??cAJwBRa@{@GyBBoFLwF??_@C{BK??_BI_@C??InDKtPSZI???oa@{@??I?eAa@aAiB??_RqIoFeC??_VgK??}DoAwhAsf@??Mx@??c@fD??_@pC??Il@??i@rD??mAm@??qBkAWO??SKeB_A??wAmA??sBaEmb@oR??}CqA??oFaC??mTiJ_AX??SH??i@Vo@X??y@^??_@NWL??sRtI??ah@hU??u@x@??c@f@??a@dA??o@d@??SqA??a@yB??YcB??[cB??qJgi@??cFiY??sA{H??sCgP??_C_N??GY??e@iC??i@_D??Mq@iJgi@oFa[??yDuT??cHga@??mByK??}DaU??YqB??_@_C??U_B??YiB??kTF??sB@eEB??EiB??sAh@??}B`A??HfD",
+      "distance": 1949,
+      "duration": 1571,
+      "weight": 1571,
+      "weight_name": "trailsplits",
+      "legs": [
+        {
+          "distance": 1949,
+          "duration": 1571,
+          "weight": 1571,
+          "summary": "",
+          "steps": [
+            {
+              "distance": 3,
+              "duration": 2,
+              "weight": 2,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "depart",
+                "location": [
+                  13.38882,
+                  52.517034
+                ],
+                "instruction": "Start"
+              }
+            },
+            {
+              "distance": 11,
+              "duration": 16,
+              "weight": 16,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "left",
+                "location": [
+                  13.3888238,
+                  52.5170095
+                ],
+                "instruction": "Turn left"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3888238,
+                    52.5170095
+                  ],
+                  "bearings": [
+                    0,
+                    90,
+                    180,
+                    270
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 4,
+              "duration": 3,
+              "weight": 3,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "left",
+                "location": [
+                  13.3889888,
+                  52.5170192
+                ],
+                "instruction": "Turn left"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3889888,
+                    52.5170192
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 107,
+              "duration": 87,
+              "weight": 87,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "right",
+                "location": [
+                  13.3889827,
+                  52.517054
+                ],
+                "instruction": "Turn right"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3889827,
+                    52.517054
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 22,
+              "duration": 16,
+              "weight": 16,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "left",
+                "location": [
+                  13.3905502,
+                  52.5171527
+                ],
+                "instruction": "Turn left"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3905502,
+                    52.5171527
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 129,
+              "duration": 104,
+              "weight": 104,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "right",
+                "location": [
+                  13.3905214,
+                  52.5173536
+                ],
+                "instruction": "Turn right"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3905214,
+                    52.5173536
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 176,
+              "duration": 134,
+              "weight": 134,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "left",
+                "location": [
+                  13.3924271,
+                  52.5174668
+                ],
+                "instruction": "Turn left"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3924271,
+                    52.5174668
+                  ],
+                  "bearings": [
+                    0,
+                    90,
+                    180,
+                    270
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 5,
+              "duration": 4,
+              "weight": 4,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "left",
+                "location": [
+                  13.3921834,
+                  52.5190421
+                ],
+                "instruction": "Turn left"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3921834,
+                    52.5190421
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 16,
+              "duration": 12,
+              "weight": 12,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "right",
+                "location": [
+                  13.3921124,
+                  52.5190551
+                ],
+                "instruction": "Turn right"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3921124,
+                    52.5190551
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 2,
+              "duration": 2,
+              "weight": 2,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "right",
+                "location": [
+                  13.3920253,
+                  52.5191878
+                ],
+                "instruction": "Turn right"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3920253,
+                    52.5191878
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 89,
+              "duration": 78,
+              "weight": 78,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "left",
+                "location": [
+                  13.3920533,
+                  52.5192015
+                ],
+                "instruction": "Turn left"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3920533,
+                    52.5192015
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 2,
+              "duration": 2,
+              "weight": 2,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "left",
+                "location": [
+                  13.391908,
+                  52.5200008
+                ],
+                "instruction": "Turn left"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.391908,
+                    52.5200008
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 12,
+              "duration": 9,
+              "weight": 9,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "slight right",
+                "location": [
+                  13.3918785,
+                  52.5200135
+                ],
+                "instruction": "Turn slight right"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3918785,
+                    52.5200135
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 2,
+              "duration": 2,
+              "weight": 2,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "slight right",
+                "location": [
+                  13.3918193,
+                  52.5201128
+                ],
+                "instruction": "Turn slight right"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3918193,
+                    52.5201128
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 195,
+              "duration": 151,
+              "weight": 151,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "slight left",
+                "location": [
+                  13.39184,
+                  52.5201292
+                ],
+                "instruction": "Turn slight left"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.39184,
+                    52.5201292
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 15,
+              "duration": 15,
+              "weight": 15,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "right",
+                "location": [
+                  13.3915534,
+                  52.521878
+                ],
+                "instruction": "Turn right"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3915534,
+                    52.521878
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 34,
+              "duration": 25,
+              "weight": 25,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "left",
+                "location": [
+                  13.3917693,
+                  52.521889
+                ],
+                "instruction": "Turn left"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3917693,
+                    52.521889
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 16,
+              "duration": 16,
+              "weight": 16,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "left",
+                "location": [
+                  13.392088,
+                  52.5219954
+                ],
+                "instruction": "Turn left"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.392088,
+                    52.5219954
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 98,
+              "duration": 75,
+              "weight": 75,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "left",
+                "location": [
+                  13.3921027,
+                  52.5221372
+                ],
+                "instruction": "Turn left"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3921027,
+                    52.5221372
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 242,
+              "duration": 204,
+              "weight": 204,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "slight left",
+                "location": [
+                  13.3918178,
+                  52.5227883
+                ],
+                "instruction": "Turn slight left"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3918178,
+                    52.5227883
+                  ],
+                  "bearings": [
+                    0,
+                    90,
+                    180,
+                    270
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 21,
+              "duration": 16,
+              "weight": 16,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "left",
+                "location": [
+                  13.3929241,
+                  52.5248551
+                ],
+                "instruction": "Turn left"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3929241,
+                    52.5248551
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 306,
+              "duration": 239,
+              "weight": 239,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "right",
+                "location": [
+                  13.3926248,
+                  52.5249218
+                ],
+                "instruction": "Turn right"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3926248,
+                    52.5249218
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 365,
+              "duration": 285,
+              "weight": 285,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "right",
+                "location": [
+                  13.3927622,
+                  52.5275026
+                ],
+                "instruction": "Turn right"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3927622,
+                    52.5275026
+                  ],
+                  "bearings": [
+                    0,
+                    90,
+                    180,
+                    270
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 56,
+              "duration": 55,
+              "weight": 55,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "left",
+                "location": [
+                  13.3977223,
+                  52.5288297
+                ],
+                "instruction": "Turn left"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3977223,
+                    52.5288297
+                  ],
+                  "bearings": [
+                    0,
+                    90,
+                    180,
+                    270
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 4,
+              "duration": 3,
+              "weight": 3,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "right",
+                "location": [
+                  13.3977154,
+                  52.5293292
+                ],
+                "instruction": "Turn right"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3977154,
+                    52.5293292
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 12,
+              "duration": 14,
+              "weight": 14,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "left",
+                "location": [
+                  13.3977675,
+                  52.529332
+                ],
+                "instruction": "Turn left"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3977675,
+                    52.529332
+                  ],
+                  "bearings": [
+                    0,
+                    120,
+                    240
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 6,
+              "duration": 4,
+              "weight": 4,
+              "name": "Torstraße",
+              "mode": "walking",
+              "maneuver": {
+                "type": "turn",
+                "modifier": "left",
+                "location": [
+                  13.3977137,
+                  52.5294369
+                ],
+                "instruction": "Turn left onto Torstraße"
+              },
+              "intersections": [
+                {
+                  "location": [
+                    13.3977137,
+                    52.5294369
+                  ],
+                  "bearings": [
+                    0,
+                    90,
+                    180,
+                    270
+                  ],
+                  "entry": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ]
+                }
+              ]
+            },
+            {
+              "distance": 0,
+              "duration": 0,
+              "weight": 0,
+              "name": "",
+              "mode": "walking",
+              "maneuver": {
+                "type": "arrive",
+                "location": [
+                  13.39763,
+                  52.529432
+                ],
+                "instruction": "Arrive"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "waypoints": [
+    {
+      "location": [
+        13.38886,
+        52.517037
+      ],
+      "name": "",
+      "distance": 3
+    },
+    {
+      "location": [
+        13.397634,
+        52.529407
+      ],
+      "name": "",
+      "distance": 3
+    }
+  ],
+  "trailsplits": {
+    "engine": {
+      "name": "trailsplits-router",
+      "router": "poc-0.7",
+      "service": "0.5.0",
+      "commit": "e7d3d74f",
+      "tiles": {
+        "release": "osm_weekly_20260927_0312",
+        "source_ts": "2026-09-27T00:00:00Z",
+        "built": "2026-09-27T18:16:50Z",
+        "schema": "routing_tiles_v1",
+        "format_version": 1,
+        "elevation_method": "nearest-node",
+        "builder_version": "2026-09-24C",
+        "verified": {
+          "bike_oneway": {
+            "pass": true,
+            "score": 1,
+            "cases": 221,
+            "gate": "gate-2026-09-26",
+            "verified_at": "2026-09-27T20:04:00.135Z",
+            "source_ts": "2026-09-27T00:00:00Z"
+          }
+        }
+      },
+      "settings": {
+        "profile": "hike",
+        "markedTrails": "prefer",
+        "maxSac": 3,
+        "hills": 0,
+        "avoidPaved": false,
+        "snapRadiusM": 1500
+      },
+      "settings_defaulted": [
+        "profile",
+        "markedTrails",
+        "maxSac",
+        "hills",
+        "avoidPaved"
+      ]
+    },
+    "summary": {
+      "distance_m": 1949,
+      "marked_m": 0,
+      "marked_fraction": 0,
+      "by_tier_m": {
+        "none": 1949,
+        "lwn": 0,
+        "rwn": 0,
+        "nwn": 0,
+        "iwn": 0
+      },
+      "max_sac": 0,
+      "unknown_sac_m": 0,
+      "paved_m": 1949,
+      "steps_m": 0,
+      "road_m": 8,
+      "ascent_m": 16,
+      "descent_m": 15,
+      "ascent_method": "route-smoothed-150m",
+      "edge_ascent_m": 49,
+      "edge_descent_m": 45,
+      "ford_m": 0,
+      "aid_m": 0,
+      "informal_m": 0,
+      "push_m": 0,
+      "relations": [],
+      "time_model": "trailsplits-hike/2",
+      "times": [
+        {
+          "id": "swiss-signpost/1",
+          "minutes": 29
+        },
+        {
+          "id": "din-33466/1",
+          "minutes": 32
+        },
+        {
+          "id": "trailsplits-hike/1",
+          "minutes": 31
+        },
+        {
+          "id": "trailsplits-hike/2",
+          "minutes": 28
+        }
+      ]
+    },
+    "warnings": [
+      {
+        "code": "difficulty_cap_defaulted",
+        "message": "No difficulty cap was given, so the default T3 applied. Give settings.maxSac, or costing_options.pedestrian.max_hiking_difficulty on /route, to choose it.",
+        "location": null
+      }
+    ],
+    "options": {
+      "read": [],
+      "satisfied": [],
+      "ignored": [],
+      "not_applied": [],
+      "refused": []
+    },
+    "trace_attributes": {
+      "edges": [
+        {
+          "length": 0.0028,
+          "way_id": 461526153,
+          "id": 461526153001,
+          "names": [
+            "Friedrichstraße"
+          ],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "road",
+          "road_class": "secondary",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0059,
+          "way_id": 1124928840,
+          "id": 1124928840001,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0053,
+          "way_id": 1447475169,
+          "id": 1447475169000,
+          "names": [],
+          "surface": "paved_rough",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0011,
+          "way_id": 1124928841,
+          "id": 1124928841003,
+          "names": [],
+          "surface": "paved_rough",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0026,
+          "way_id": 1124928841,
+          "id": 1124928841004,
+          "names": [],
+          "surface": "paved_rough",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0986,
+          "way_id": 171423002,
+          "id": 171423002000,
+          "names": [],
+          "surface": "paved_rough",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0079,
+          "way_id": 171423002,
+          "id": 171423002001,
+          "names": [],
+          "surface": "paved_rough",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0047,
+          "way_id": 1124918892,
+          "id": 1124918892000,
+          "names": [],
+          "surface": "paved_rough",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.007,
+          "way_id": 1158551345,
+          "id": 1158551345001,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.007,
+          "way_id": 1158551345,
+          "id": 1158551345000,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0035,
+          "way_id": 1158551343,
+          "id": 1158551343000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0024,
+          "way_id": 1158551332,
+          "id": 1158551332001,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.003,
+          "way_id": 1158551332,
+          "id": 1158551332000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0062,
+          "way_id": 1158551344,
+          "id": 1158551344001,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0069,
+          "way_id": 1158551344,
+          "id": 1158551344000,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0027,
+          "way_id": 1171464765,
+          "id": 1171464765003,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0549,
+          "way_id": 1171464765,
+          "id": 1171464765002,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.053,
+          "way_id": 1171464765,
+          "id": 1171464765001,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.176,
+          "way_id": 1443932520,
+          "id": 1443932520001,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.005,
+          "way_id": 1447255651,
+          "id": 1447255651001,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.004,
+          "way_id": 1447255651,
+          "id": 1447255651000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0055,
+          "way_id": 1447255647,
+          "id": 1447255647001,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0045,
+          "way_id": 1447255647,
+          "id": 1447255647000,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0018,
+          "way_id": 1447255648,
+          "id": 1447255648002,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0024,
+          "way_id": 1447255648,
+          "id": 1447255648001,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0894,
+          "way_id": 1447257519,
+          "id": 1447257519000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0024,
+          "way_id": 1447257513,
+          "id": 1447257513001,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0011,
+          "way_id": 1447257513,
+          "id": 1447257513000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0033,
+          "way_id": 1088754431,
+          "id": 1088754431001,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0061,
+          "way_id": 1088754431,
+          "id": 1088754431000,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0011,
+          "way_id": 1447257515,
+          "id": 1447257515002,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0022,
+          "way_id": 1447257515,
+          "id": 1447257515001,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0189,
+          "way_id": 1087301106,
+          "id": 1087301106007,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0057,
+          "way_id": 1087301106,
+          "id": 1087301106006,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0825,
+          "way_id": 1087301106,
+          "id": 1087301106005,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0882,
+          "way_id": 1087301106,
+          "id": 1087301106004,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0068,
+          "way_id": 1088754427,
+          "id": 1088754427000,
+          "names": [],
+          "surface": "paved_rough",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0078,
+          "way_id": 1088754427,
+          "id": 1088754427001,
+          "names": [],
+          "surface": "paved_rough",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.034,
+          "way_id": 1447257517,
+          "id": 1447257517004,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0086,
+          "way_id": 1088754426,
+          "id": 1088754426001,
+          "names": [],
+          "surface": "paved_rough",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0071,
+          "way_id": 1088754426,
+          "id": 1088754426000,
+          "names": [],
+          "surface": "paved_rough",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.027,
+          "way_id": 1087301102,
+          "id": 1087301102002,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0614,
+          "way_id": 1088718159,
+          "id": 1088718159000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "bridge": true,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0097,
+          "way_id": 1088718158,
+          "id": 1088718158000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0356,
+          "way_id": 1088718158,
+          "id": 1088718158001,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.014,
+          "way_id": 1088718158,
+          "id": 1088718158002,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.043,
+          "way_id": 1088718158,
+          "id": 1088718158003,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.1489,
+          "way_id": 1088718158,
+          "id": 1088718158004,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0021,
+          "way_id": 1126615536,
+          "id": 1126615536000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.006,
+          "way_id": 1158581414,
+          "id": 1158581414001,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0052,
+          "way_id": 1158581414,
+          "id": 1158581414000,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0016,
+          "way_id": 1192156006,
+          "id": 1192156006000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0065,
+          "way_id": 1070124291,
+          "id": 1070124291000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0046,
+          "way_id": 1192156004,
+          "id": 1192156004000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0083,
+          "way_id": 461165665,
+          "id": 461165665001,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0072,
+          "way_id": 461165665,
+          "id": 461165665000,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0056,
+          "way_id": 1192156005,
+          "id": 1192156005000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0756,
+          "way_id": 225400588,
+          "id": 225400588000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0092,
+          "way_id": 225400588,
+          "id": 225400588001,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.014,
+          "way_id": 225400588,
+          "id": 225400588002,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0436,
+          "way_id": 1191659349,
+          "id": 1191659349000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0011,
+          "way_id": 1216417098,
+          "id": 1216417098000,
+          "names": [],
+          "surface": "paved_rough",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0052,
+          "way_id": 1069997457,
+          "id": 1069997457001,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0033,
+          "way_id": 1069997457,
+          "id": 1069997457000,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0032,
+          "way_id": 1095407479,
+          "id": 1095407479002,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0368,
+          "way_id": 1095407479,
+          "id": 1095407479001,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0769,
+          "way_id": 1095407479,
+          "id": 1095407479000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0035,
+          "way_id": 1219532901,
+          "id": 1219532901000,
+          "names": [],
+          "surface": "paved_rough",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0023,
+          "way_id": 1069677818,
+          "id": 1069677818001,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.003,
+          "way_id": 1069677818,
+          "id": 1069677818000,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0028,
+          "way_id": 1219532900,
+          "id": 1219532900000,
+          "names": [],
+          "surface": "paved_rough",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0029,
+          "way_id": 504171780,
+          "id": 504171780000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0045,
+          "way_id": 1069677819,
+          "id": 1069677819000,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0037,
+          "way_id": 1069677819,
+          "id": 1069677819001,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0036,
+          "way_id": 1067958322,
+          "id": 1067958322006,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0501,
+          "way_id": 1067958322,
+          "id": 1067958322005,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0311,
+          "way_id": 1067958322,
+          "id": 1067958322004,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0117,
+          "way_id": 1067958322,
+          "id": 1067958322003,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0203,
+          "way_id": 1067958322,
+          "id": 1067958322002,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0177,
+          "way_id": 1067958322,
+          "id": 1067958322001,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.001,
+          "way_id": 1067958322,
+          "id": 1067958322000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.005,
+          "way_id": 1069997446,
+          "id": 1069997446000,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0059,
+          "way_id": 1069997446,
+          "id": 1069997446001,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0018,
+          "way_id": 1067958318,
+          "id": 1067958318000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0499,
+          "way_id": 1067958318,
+          "id": 1067958318001,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0331,
+          "way_id": 1067958318,
+          "id": 1067958318002,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0256,
+          "way_id": 1067958318,
+          "id": 1067958318003,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0404,
+          "way_id": 1067958318,
+          "id": 1067958318004,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0151,
+          "way_id": 1067958318,
+          "id": 1067958318005,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0261,
+          "way_id": 1067958318,
+          "id": 1067958318006,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0041,
+          "way_id": 1067958318,
+          "id": 1067958318007,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0046,
+          "way_id": 1067958319,
+          "id": 1067958319001,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0034,
+          "way_id": 1067958319,
+          "id": 1067958319000,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0038,
+          "way_id": 1065695218,
+          "id": 1065695218007,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0381,
+          "way_id": 1219532910,
+          "id": 1219532910001,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0174,
+          "way_id": 1219532910,
+          "id": 1219532910002,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0035,
+          "way_id": 1184309425,
+          "id": 1184309425001,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0048,
+          "way_id": 1184309423,
+          "id": 1184309423000,
+          "names": [],
+          "surface": "paved",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0073,
+          "way_id": 1067958316,
+          "id": 1067958316000,
+          "names": [],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "footway",
+          "road_class": "service_other",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        },
+        {
+          "length": 0.0057,
+          "way_id": 36689634,
+          "id": 36689634000,
+          "names": [
+            "Torstraße"
+          ],
+          "surface": "paved_smooth",
+          "unpaved": false,
+          "use": "road",
+          "road_class": "secondary",
+          "sac_scale": 0,
+          "trailsplits_network_tier": 0
+        }
+      ]
+    },
+    "compare": null,
+    "timing": {
+      "tiles_ms": 600,
+      "route_ms": 73,
+      "compare_wait_ms": 0,
+      "total_ms": 673,
+      "tiles_requested": 1,
+      "tiles_loaded": 1,
+      "tiles_missing": 0,
+      "corridor_margin_m": 1500,
+      "corridor_expanded": false,
+      "compare_mode": "off"
+    }
+  }
+}
