@@ -93,3 +93,6 @@ crashlytics-build.properties
 /Assets/_Recovery.meta
 *.keystore
 *.jks
+
+# Authored offline test project; Unity-generated solution projects stay ignored.
+!/Tools/SpeechValidation/SpeechValidation.csproj

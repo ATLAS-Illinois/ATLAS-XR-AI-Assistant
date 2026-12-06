@@ -2,6 +2,8 @@
 
 This standalone Unity project presents a compact heads-up display with hand gestures, live captions, translation, assistant speech, camera and gallery controls, and walking navigation. Some features use external services. The scene uses the Built-in Render Pipeline and the Oculus XR Plug-in. The campus game that later integrated this assistant lives in the [ATLAS Quad Games repository](https://github.com/ATLAS-Illinois/ATLAS-VR-Quad-Games).
 
+Start with the [future-intern handoff](HANDOFF.md) for feature boundaries, service ownership, phone-companion deployment and the build acceptance checklist. Quad-specific game tutorials and local landmark navigation are maintained in the separate Quad Games project.
+
 ## Open the project
 
 1. Install Unity **6000.3.15f1** with Android Build Support, its SDK/NDK tools, and OpenJDK.
