@@ -1,6 +1,10 @@
 # ATLAS XR AI Assistant
 
-This repository contains two versions of the standalone XR AI Assistant I developed during my ATLAS internship. It combines a head-following display, hand gestures, speech, camera capture, captions and navigation. In a separate internship project, I integrated the assistant into the team's existing VR Quad Games environment.
+The ATLAS team's designated repository is [ATLAS-Illinois/ATLAS-XR-AI-Assistant](https://github.com/ATLAS-Illinois/ATLAS-XR-AI-Assistant). Use that repository for future team development and pull requests. [Mike Lee's personal repository](https://github.com/DJMikeLee/ATLAS-XR-AI-Assistant) retains the original development history and portfolio copy.
+
+**Initial handoff:** [ATLAS sync PR #1](https://github.com/ATLAS-Illinois/ATLAS-XR-AI-Assistant/pull/1) must be merged before the organization copy contains the current project below. While it is pending, the [personal repository's current project](https://github.com/DJMikeLee/ATLAS-XR-AI-Assistant/tree/main/XR_AI_Assistant_6000_3_15) remains available.
+
+This repository contains two versions of the standalone XR AI Assistant developed by Mike Lee during his ATLAS internship. It combines a head-following display, hand gestures, speech, camera capture, captions and navigation. In a separate internship project, Mike integrated the assistant into the team's existing VR Quad Games environment.
 
 | Unity Editor | Project | Starting point |
 | --- | --- | --- |
