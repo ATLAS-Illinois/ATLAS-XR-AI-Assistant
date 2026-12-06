@@ -76,6 +76,17 @@ For each result record **date, commit/build, device/OS, scenario, observed resul
 
 ## Ownership and next maintainer
 
-The current repository is [DJMikeLee/ATLAS-XR-AI-Assistant](https://github.com/DJMikeLee/ATLAS-XR-AI-Assistant). Transfer to ATLAS-Illinois is planned and remains subject to the organization's administrator/transfer requirements; do not describe it as completed until the repository owner is verified.
+The team's designated maintained repository is [ATLAS-Illinois/ATLAS-XR-AI-Assistant](https://github.com/ATLAS-Illinois/ATLAS-XR-AI-Assistant). It uses the existing organization-owned fork; transferring the original repository is no longer the handoff plan. [DJMikeLee/ATLAS-XR-AI-Assistant](https://github.com/DJMikeLee/ATLAS-XR-AI-Assistant) remains the original development history and personal portfolio copy.
 
-Before the outgoing maintainer leaves, assign repository and service administrators, confirm the phone site's deployment owner, and share secrets through an approved private channel. After any transfer, update clone URLs, links/contact strings and collaborator permissions, then repeat a clean-checkout build. Keep this project separate from Quad Games, preserve teammates' work, and include both projects' acceptance results whenever porting a shared fix.
+For a new checkout:
+
+```powershell
+git clone https://github.com/ATLAS-Illinois/ATLAS-XR-AI-Assistant.git
+cd ATLAS-XR-AI-Assistant/XR_AI_Assistant_6000_3_15
+```
+
+Then follow the package restore and Unity setup instructions above. For an existing Git clone, inspect `git remote -v` and point its contribution remote to the ATLAS repository; changing the remote URL does not copy commits or merge branches. Do not initialize or reset an unrelated working Unity folder to change repository ownership.
+
+Before completing the handoff, an ATLAS maintainer with write access must merge the initial sync from the latest personal repository and verify the organization copy contains this handoff and the current project. Forks do not automatically receive later upstream commits. After that sync, create branches and send future pull requests to **ATLAS-Illinois/ATLAS-XR-AI-Assistant**, with an ATLAS maintainer reviewing and merging them. Review any later upstream sync against the team's changes; do not overwrite organization work to match the personal copy.
+
+Assign repository and service administrators, confirm the phone site's deployment owner, and share secrets through an approved private channel. Keeping the GitHub fork does not move the separately hosted `https://djmikelee.github.io/quad-tracker/` website or transfer API accounts. Repeat a clean-checkout build from the organization repository. Keep this project separate from Quad Games, preserve teammates' work, and include both projects' acceptance results whenever porting a shared fix.
