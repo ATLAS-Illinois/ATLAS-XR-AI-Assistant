@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+  <!-- Unity's cache suffix varies between installations. Resolve the installed
+       source, or accept a package directory supplied with -p:VoiceSdkDirectory. -->
+  <ItemGroup Condition="'$(VoiceSdkDirectory)' == ''">
+    <_VoiceSdkCandidate Include="../../Library/PackageCache/com.meta.xr.sdk.voice@*/Lib/Wit.ai/Scripts/Runtime/Audio/IAudioClipStream.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../../Assets/Scripts/BufferedAssistantSpeech.cs" Link="BufferedAssistantSpeech.cs" />
+  </ItemGroup>
+  <Target Name="ValidateVoiceSdkSources" BeforeTargets="CoreCompile">
+    <Error Condition="'$(VoiceSdkDirectory)' == '' and '@(_VoiceSdkCandidate->Count())' == '0'"
+           Text="Meta Voice SDK sources were not found. Open this project in Unity once to restore its packages, or pass -p:VoiceSdkDirectory=the-package-directory. See Tools/SpeechValidation/README.md." />
+    <Error Condition="'$(VoiceSdkDirectory)' == '' and '@(_VoiceSdkCandidate->Count())' != '0' and '@(_VoiceSdkCandidate->Count())' != '1'"
+           Text="Multiple cached Meta Voice SDK packages were found. Pass -p:VoiceSdkDirectory=the-package-directory to select the version pinned by Packages/packages-lock.json." />
+    <PropertyGroup Condition="'$(VoiceSdkDirectory)' == ''">
+      <VoiceSdkAudioDirectory>@(_VoiceSdkCandidate->'%(RootDir)%(Directory)')</VoiceSdkAudioDirectory>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(VoiceSdkDirectory)' != ''">
+      <VoiceSdkAudioDirectory>$(VoiceSdkDirectory)/Lib/Wit.ai/Scripts/Runtime/Audio</VoiceSdkAudioDirectory>
+    </PropertyGroup>
+    <Error Condition="!Exists('$(VoiceSdkAudioDirectory)/IAudioClipStream.cs') or !Exists('$(VoiceSdkAudioDirectory)/BaseAudioClipStream.cs') or !Exists('$(VoiceSdkAudioDirectory)/RawAudioClipStream.cs')"
+           Text="The selected Voice SDK directory does not contain the expected Wit.ai audio sources. Supply the root of the installed com.meta.xr.sdk.voice package with -p:VoiceSdkDirectory." />
+    <ItemGroup>
+      <Compile Include="$(VoiceSdkAudioDirectory)/IAudioClipStream.cs" Link="InstalledSDK/IAudioClipStream.cs" />
+      <Compile Include="$(VoiceSdkAudioDirectory)/BaseAudioClipStream.cs" Link="InstalledSDK/BaseAudioClipStream.cs" />
+      <Compile Include="$(VoiceSdkAudioDirectory)/RawAudioClipStream.cs" Link="InstalledSDK/RawAudioClipStream.cs" />
+    </ItemGroup>
+  </Target>
+</Project>
